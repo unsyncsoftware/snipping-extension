@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Selective Snipping Tool",
+  "description": "Capture and download a selected area of the current tab.",
+  "version": "0.1.0",
+  "permissions": [
+    "activeTab",
+    "downloads",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Snip visible tab"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
